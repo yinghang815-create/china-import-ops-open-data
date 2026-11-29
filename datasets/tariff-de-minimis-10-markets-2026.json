@@ -1,0 +1,215 @@
+{
+  "dataset": "tariff-de-minimis-10-markets-2026",
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-29",
+  "license": "CC-BY-4.0",
+  "attribution": "ChinaBrandPath Open Data (https://tools.chinabrandpath.com)",
+  "methodologyNotes": {
+    "customsValuationBasis": "FOB customs valuation countries (US, plus CA/AU) assess import duty on FOB + origin pickup, excluding international ocean/air freight and insurance. CIF customs valuation markets (MX, DE, GB, SA, IN, BR, JP, ID, RU) assess duty on landed CIF value and stack import VAT/GST/IVA on (CIF + Duty + applicable border fees).",
+    "ddpInputVatTrap": "When a registered B2B importer buys under unverified third-party 'all-in DDP', the seller's forwarder clears under a third-party or pooled tax ID. Even if customs clearance is lawful, the buyer cannot claim input VAT/GST/IVA credit (10% to 20% of landed value), inflating true net economic SKU cost compared with FOB/CIF cleared under the buyer's own EORI/RFC/GSTIN/VAT/CR."
+  },
+  "markets": [
+    {
+      "countryCode": "US",
+      "countryName": "United States",
+      "customsValuationBase": "FOB",
+      "indirectTaxName": "Federal Import VAT (None; State Sales Tax at retail)",
+      "standardVatGstPct": 0,
+      "vatRecoverableForRegisteredB2B": false,
+      "vatRecoverabilityNotes": "0% federal import VAT at CBP border; B2B wholesalers/distributors hold state resale certificates exempting wholesale inventory from state sales tax. Merchandise Processing Fee (MPF 0.3464%, min $31.67 / max $614.35) + Harbor Maintenance Fee (HMF 0.125% ocean) are non-recoverable cost.",
+      "deMinimisThresholdLocal": "$0 USD for China-origin (CN/HK) goods ($800 Section 321 removed for CN/HK)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "US Section 321 ($800 USD) duty-free de minimis eligibility is REMOVED for China-origin (CN and HK) products. All China-origin commercial parcels and freight require dutiable entry (Type 01/11 Formal Entry >$2,500 or restricted/tariffed lines) with full 10-digit HTSUS MFN + Section 301 + applicable IEEPA/reciprocal tariffs assessed from the first dollar, plus Customs Bond and ISF 10+2 filing 24h prior to vessel loading.",
+      "keyComplianceMarks": [
+        "FCC (47 CFR Part 15 RF/electronics)",
+        "UL / ETL (NRTL electrical safety)",
+        "CPSC / CPSIA (children's & consumer products)",
+        "FDA (food-contact, cosmetics, medical)",
+        "19 USC 1304 Permanent 'Made in China' marking"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=US",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/scenarios/us-section-321-de-minimis-calculator"
+    },
+    {
+      "countryCode": "MX",
+      "countryName": "Mexico",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "IVA (Impuesto al Valor Agregado)",
+      "standardVatGstPct": 16,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "16% import IVA (assessed on CIF + IGI duty + 0.8% DTA customs processing fee) is 100% creditable input tax ONLY when cleared formally on a Pedimento A1 under the Mexican buyer's own RFC and Padrón de Importadores. Grey-channel 'all-in DDP' forfeits the 16% IVA credit and leaves inventory without lawful CFDI/Pedimento traceability.",
+      "deMinimisThresholdLocal": "$0 USD commercial B2B (19% flat courier tariff + strict RFC enforcement on non-FTA e-commerce)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "Simplified courier duty-free treatment is closed for non-T-MEC/China-origin commercial shipments (19% flat courier tax + mandatory RFC/CURP anti-splitting rules on small parcels). All B2B resale imports require active RFC, Padrón de Importadores (plus Sectorial registry for textiles, footwear, steel, etc.), licensed Agente Aduanal, and formal Pedimento A1. Note elevated 15%–35%+ MFN IGI tariffs across 544+ HS headings.",
+      "keyComplianceMarks": [
+        "NOM-050-SCFI (Spanish commercial product labeling)",
+        "NOM-024-SCFI (electronics/appliances Spanish manual & warranty)",
+        "NOM-001 / NOM-003 / NOM-019 (NYCE / ANCE electrical & IT safety)",
+        "COFEPRIS (cosmetics, supplements, food-contact, medical)"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=MX",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/scenarios/mexico-16-iva-pedimento-calculator"
+    },
+    {
+      "countryCode": "DE",
+      "countryName": "Germany (European Union)",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "EUSt (Einfuhrumsatzsteuer / Import VAT)",
+      "standardVatGstPct": 19,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "19% EUSt (7% reduced rate on qualifying books/food/medical) is 100% deductible as Vorsteuer for German USt-IdNr + EU EORI registered companies holding the official ATLAS Einfuhrabgabenbescheid in their own legal name as Importer/Declarant. Third-party DDP customs clearance in Rotterdam/Budapest without valid fiscal representation or buyer EORI voids German Vorsteuer recovery.",
+      "deMinimisThresholdLocal": "€0 EUR for Import VAT; €150 EUR for EU Customs Duty (B2C parcels only; EU reform phasing out)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "€0 VAT de minimis since July 2021 (IOSS applies strictly to B2C consignments ≤€150). Commercial B2B shipments require an EU EORI number, ICS2 Release 3 pre-arrival ENS safety filing (6-digit HS + buyer EORI across sea, air, rail, and road), and ATLAS formal customs release.",
+      "keyComplianceMarks": [
+        "CE Marking (LVD, EMC, RED, Machinery)",
+        "EU GPSR 2023/988 (Mandatory EU Responsible Person name & postal/electronic address on label)",
+        "LUCID VerpackG / WEEE (EAR) / BattG EPR numbers",
+        "REACH & RoHS technical file"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=DE",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/ddp-incoterms-converter"
+    },
+    {
+      "countryCode": "GB",
+      "countryName": "United Kingdom",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "UK Import VAT",
+      "standardVatGstPct": 20,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "20% UK Import VAT is 100% recoverable for UK VAT + GB EORI registered B2B importers. Using Postponed VAT Accounting (PVA) on HMRC CDS declarations eliminates upfront border VAT cash outlay entirely (accounted for on the quarterly VAT Return via monthly MPIVS statement).",
+      "deMinimisThresholdLocal": "£0 GBP for VAT; £135 GBP for UKGT Customs Duty (intrinsic value, non-excise)",
+      "chinaOriginDeMinimisEligible": true,
+      "deMinimisAndFormalEntryRules2026": "Consignments ≤£135 are relieved from UK Global Tariff (UKGT) customs duty (except excise/gifts), but 20% VAT applies from £0 (collected at point of sale or reverse-charged on B2B invoices where buyer UK VAT number is supplied). Consignments >£135 require full HMRC CDS import entry under buyer GB EORI.",
+      "keyComplianceMarks": [
+        "UKCA / Indefinitely recognized CE Marking (DBT eligible categories)",
+        "Mandatory UK Importer name & UK postal address on product/packaging",
+        "UK RoHS & UK REACH",
+        "UK WEEE & Extended Producer Responsibility (pEPR)"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=GB",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/ddp-incoterms-converter"
+    },
+    {
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "ZATCA Import VAT",
+      "standardVatGstPct": 15,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "15% ZATCA VAT (assessed on CIF + GCC/Saudi Customs Duty, typically 5%–15%+) is creditable input VAT for Saudi Commercial Registration (CR) + 15-digit ZATCA VAT-registered businesses clearing formally through FASAH under their own Importer CR.",
+      "deMinimisThresholdLocal": "0 SAR for VAT & commercial B2B (personal-use exemption strictly excludes commercial stock)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "Zero VAT de minimis at Saudi ports/airports. All commercial B2B shipments require an active Saudi CR with matching import activity code, FASAH customs broker authorization, permanent non-removable 'Made in China' country-of-origin marking (sticker-only COO triggers port rejection), and pre-arrival SABER Shipment Certificate of Conformity (SCoC).",
+      "keyComplianceMarks": [
+        "SABER / SASO (PCoC Product CoC + per-shipment SCoC)",
+        "GCC G-Mark (low-voltage electrical equipment)",
+        "SFDA (cosmetics, food, medical devices)",
+        "CST / CITC (wireless, Bluetooth, cellular)",
+        "Arabic product & warning labels + engraved/printed COO"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=SA",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/compliance-labeling-checker"
+    },
+    {
+      "countryCode": "IN",
+      "countryName": "India",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "IGST (Integrated Goods and Services Tax)",
+      "standardVatGstPct": 18,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "18% standard IGST benchmark (slabs: 5% / 12% / 18% / 28% by HSN, assessed on CIF + Basic Customs Duty BCD + 10% Social Welfare Surcharge SWS on BCD) is 100% creditable via Input Tax Credit (ITC) when cleared on an ICEGATE Bill of Entry under buyer IEC + GSTIN. BCD and SWS are non-recoverable cost.",
+      "deMinimisThresholdLocal": "₹0 INR for commercial B2B & e-commerce parcels (strictly dutiable; bona fide non-resale samples capped at ₹10,000)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "India enforces effectively zero commercial de minimis. All B2B imports require DGFT Importer-Exporter Code (IEC), GSTIN, Authorized Dealer (AD) Code registered at the port of entry, KYC with customs house agent, and ICEGATE Bill of Entry. Mandatory BIS Quality Control Orders (QCOs) require the actual Chinese manufacturing plant (not a trading company) to hold an active BIS license prior to shipment.",
+      "keyComplianceMarks": [
+        "BIS (ISI Scheme-I & CRS Scheme-II mandatory QCO registration)",
+        "WPC ETA (wireless / RF equipment)",
+        "CPCB EPR Registration (plastic packaging, e-waste, battery)",
+        "Legal Metrology (Packaged Commodities) Rules MRP & importer label"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=IN",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/compliance-labeling-checker"
+    },
+    {
+      "countryCode": "BR",
+      "countryName": "Brazil",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "ICMS (State VAT grossed-up 'por dentro') + IPI / PIS / COFINS stack",
+      "standardVatGstPct": 18,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "State ICMS (17%–20%, 18% benchmark calculated 'por dentro') plus federal IPI, PIS-Importação (2.1%), and COFINS-Importação (9.65%) cascade on top of CIF + II (Import Duty). Registered corporate importers under Lucro Real (and partially Lucro Presumido for ICMS/IPI) recover input tax credits via formal DUIMP/Siscomex clearance; Simples Nacional micro-enterprises cannot recover import tax credits.",
+      "deMinimisThresholdLocal": "$0 USD duty-free (Remessa Conforme charges 20% federal duty ≤$50 + 17% ICMS for B2C only)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "Duty-free $50 parcel exemption is abolished (20% federal import tax up to $50 + 17% ICMS under Remessa Conforme for B2C; 60% simplified RTS up to $3,000). Commercial B2B inventory requires active CNPJ, Receita Federal RADAR/Siscomex habilitation (Expressa/Limitada/Ilimitada capital tier), and formal DUIMP/DI entry.",
+      "keyComplianceMarks": [
+        "INMETRO (compulsory safety mark for appliances, toys, auto parts, cookware, LEDs)",
+        "ANATEL (telecom, Wi-Fi, Bluetooth RF homologation)",
+        "ANVISA (cosmetics, medical, food-contact)",
+        "CDC Portuguese retail packaging & CNPJ importer identification"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=BR",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/compliance-labeling-checker"
+    },
+    {
+      "countryCode": "JP",
+      "countryName": "Japan",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "JCT (Japanese Consumption Tax / 消費税)",
+      "standardVatGstPct": 10,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "10% JCT (7.8% national + 2.2% local consumption tax assessed on CIF + Customs Duty) is creditable under Japan's Qualified Invoice System (インボイス制度) ONLY when the Japanese corporate buyer is named as the actual Importer of Record (輸入者) on the Japan Customs Import Permit. Non-resident seller DDP prevents the Japanese buyer from deducting 10% input JCT.",
+      "deMinimisThresholdLocal": "¥10,000 JPY customs value (~$65 USD; excludes leather, footwear, knitwear; B2C reform tightening)",
+      "chinaOriginDeMinimisEligible": true,
+      "deMinimisAndFormalEntryRules2026": "Small consignments with customs value ≤¥10,000 JPY are exempt from general duty and JCT unless on the statutory exclusion list (leather bags, footwear, knitted apparel, certain foodstuffs). Under tightened Japan Customs ACP/IOR enforcement (2025–2026), commercial resale cargo imported into warehouses/FBA must declare transaction value under a legitimate Importer of Record (or registered Attorney for Customs Procedures ACP + non-resident IOR disclosure).",
+      "keyComplianceMarks": [
+        "PSE Mark (Diamond PSE & Circle PSE under DENAN — requires Japanese Notifying Supplier name on label)",
+        "TELEC / GITEKI (技適 Radio Law for Bluetooth/Wi-Fi)",
+        "PSC Mark (consumer product safety)",
+        "MHLW Food Sanitation Act positive-list testing (all kitchenware, drinkware & toys for <6y)"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=JP",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/ddp-incoterms-converter"
+    },
+    {
+      "countryCode": "ID",
+      "countryName": "Indonesia",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "PPN (Pajak Pertambahan Nilai / Import VAT)",
+      "standardVatGstPct": 11,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "Effective 11% PPN on general non-luxury goods (12% statutory headline rate × 11/12 DPP tax base under PMK 131/2024; 12% full rate on luxury items) plus PPh Pasal 22 prepaid income tax (2.5% with API-U/NIB) are creditable on corporate tax/VAT filings ONLY with an official CEISA PIB import declaration under buyer NPWP/PKP. Illegal 'borongan' all-in grey forwarders forfeit all tax credits and risk DJBC seizure.",
+      "deMinimisThresholdLocal": "$3.00 USD FOB (parcels >$3 incur 7.5% duty + PPN; textiles/footwear/bags face full MFN + safeguard tariffs)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "Indonesia maintains one of the world's lowest de minimis thresholds at $3.00 USD FOB. Commercial B2B imports require NIB functioning as API-U (General Importer ID) or API-P, NPWP, and strict pre-shipment Permendag quotas/approvals (PI Persetujuan Impor + LS Laporan Surveyor physical pre-shipment inspection in China before vessel loading) across electronics, apparel, footwear, cosmetics, toys, and steel.",
+      "keyComplianceMarks": [
+        "SNI (Standar Nasional Indonesia mandatory mark for toys, appliances, ceramics, steel, tires)",
+        "SDPPI / DJID Postel (wireless & telecom)",
+        "BPOM (cosmetics, food, supplements)",
+        "BPJPH Halal Certification & Bahasa Indonesia pre-import label registration"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=ID",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/compliance-labeling-checker"
+    },
+    {
+      "countryCode": "RU",
+      "countryName": "Russia (EAEU)",
+      "customsValuationBase": "CIF",
+      "indirectTaxName": "НДС (Import VAT)",
+      "standardVatGstPct": 20,
+      "vatRecoverableForRegisteredB2B": true,
+      "vatRecoverabilityNotes": "20% import НДС (10% reduced rate on qualifying children's/medical/food goods, assessed on EAEU border CIF/CIP value + EAEU Customs Duty) is 100% deductible for Russian OOO/AO entities on the General Tax System (ОСНО) holding an official FTS Cargo Customs Declaration (ДТ / GTD). Grey 'карго' consolidation provides zero ДТ, zero VAT recovery, and blocks retail/marketplace sales requiring Chestny ZNAK.",
+      "deMinimisThresholdLocal": "€0 EUR commercial B2B (€200 EUR / 31 kg applies strictly to non-commercial B2C personal parcels)",
+      "chinaOriginDeMinimisEligible": false,
+      "deMinimisAndFormalEntryRules2026": "Commercial B2B imports have zero duty-free parcel de minimis and require formal white clearance (белая растаможка) via FTS Russia electronic declaration (ДТ), foreign-trade contract registration (УНК for contracts ≥3M RUB imports), and pre-clearance serialization/aggregation under Chestny ZNAK (Честный ЗНАК) where mandated.",
+      "keyComplianceMarks": [
+        "EAC Mark (ЕАС Eurasian Conformity CoC СС ТР ЕАЭС / DoC ДС ТР ЕАЭС via EAEU-resident Applicant)",
+        "Честный ЗНАК (Mandatory DataMatrix digital track-and-trace codes applied prior to customs release)",
+        "FSB Notification (cryptographic/Wi-Fi/Bluetooth electronics)",
+        "Russian-language nameplate & user manual"
+      ],
+      "calculatorUrl": "https://tools.chinabrandpath.com/landed-cost-calculator?country=RU",
+      "scenarioCalculatorUrl": "https://tools.chinabrandpath.com/china-overland-corridor-planner"
+    }
+  ]
+}

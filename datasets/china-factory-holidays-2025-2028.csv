@@ -1,0 +1,15 @@
+id,name_en,name_zh,statutory_start,statutory_end,statutory_days,factory_stop_start,factory_resume_end,effective_stop_days,recommended_ship_cutoff,severity,planner_url
+cny-2025,2025 Chinese New Year Factory Shutdown,2025 春节工厂停工期,2025-01-28,2025-02-04,8,2025-01-20,2025-02-14,26,2025-01-12,critical,https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner
+national-2025,2025 China National Day & Mid-Autumn Golden Week,2025 国庆中秋黄金周,2025-10-01,2025-10-08,8,2025-09-30,2025-10-09,10,2025-09-22,high,https://tools.chinabrandpath.com/china-sea-freight-route
+cny-2026,2026 Chinese New Year Factory Shutdown,2026 春节工厂停工期,2026-02-15,2026-02-23,9,2026-02-06,2026-03-04,27,2026-01-28,critical,https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner
+labor-2026,2026 China Labor Day Break,2026 五一劳动节假期,2026-05-01,2026-05-05,5,2026-04-30,2026-05-06,7,2026-04-24,medium,https://tools.chinabrandpath.com/china-sea-freight-route
+dragonboat-2026,2026 Dragon Boat Festival,2026 端午节假期,2026-06-19,2026-06-21,3,2026-06-19,2026-06-22,4,2026-06-15,low,https://tools.chinabrandpath.com/china-sea-freight-route
+midautumn-2026,2026 Mid-Autumn Festival,2026 中秋节假期,2026-09-25,2026-09-27,3,2026-09-25,2026-09-28,4,2026-09-21,low,https://tools.chinabrandpath.com/china-sea-freight-route
+national-2026,2026 China National Day Golden Week,2026 国庆黄金周,2026-10-01,2026-10-07,7,2026-09-30,2026-10-08,9,2026-09-22,high,https://tools.chinabrandpath.com/china-sea-freight-route
+newyear-2027,2027 New Year Customs & Warehouse Cutoff,2027 元旦报关与仓库休假窗口,2027-01-01,2027-01-03,3,2026-12-31,2027-01-04,5,2026-12-26,medium,https://tools.chinabrandpath.com/china-sea-freight-route
+cny-2027-est,2027 Chinese New Year Factory Shutdown (Lunar New Year Feb 6),2027 春节工厂停工期（正月初一 2027-02-06）,2027-02-05,2027-02-11,7,2027-01-27,2027-02-22,27,2027-01-19,critical,https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner
+labor-2027,2027 China Labor Day Break,2027 五一劳动节假期,2027-05-01,2027-05-05,5,2027-04-30,2027-05-06,7,2027-04-24,medium,https://tools.chinabrandpath.com/china-sea-freight-route
+dragonboat-2027,2027 Dragon Boat Festival,2027 端午节假期,2027-06-09,2027-06-11,3,2027-06-09,2027-06-12,4,2027-06-04,low,https://tools.chinabrandpath.com/china-sea-freight-route
+midautumn-2027,2027 Mid-Autumn Festival,2027 中秋节假期,2027-09-15,2027-09-17,3,2027-09-15,2027-09-18,4,2027-09-10,low,https://tools.chinabrandpath.com/china-sea-freight-route
+national-2027,2027 China National Day Golden Week,2027 国庆黄金周,2027-10-01,2027-10-07,7,2027-09-30,2027-10-08,9,2027-09-22,high,https://tools.chinabrandpath.com/china-sea-freight-route
+cny-2028-est,2028 Chinese New Year Factory Shutdown (Lunar New Year Jan 26),2028 春节工厂停工参考窗口（正月初一 2028-01-26）,2028-01-25,2028-01-31,7,2028-01-16,2028-02-11,27,2028-01-08,critical,https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner

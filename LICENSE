@@ -1,0 +1,57 @@
+Dual Licensing Notice — ChinaBrandPath China Import Operations Open Data
+========================================================================
+
+1. CODE & BILINGUAL TEMPLATES (`scripts/**`, `templates/**`) — MIT License
+2. STRUCTURED DATASETS & GUIDES (`datasets/**`) — Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+------------------------------------------------------------------------
+PART 1: MIT License (Applies to `scripts/` and `templates/`)
+------------------------------------------------------------------------
+
+Copyright (c) 2026 ChinaBrandPath (https://chinabrandpath.com | https://tools.chinabrandpath.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of these scripts and bilingual contract/SOP templates ("Software and Templates"),
+to deal in the Software and Templates without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software and Templates, and to permit
+persons to whom the Software and Templates are furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software and Templates.
+
+THE SOFTWARE AND TEMPLATES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR TEMPLATES OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE AND TEMPLATES.
+
+Legal Disclaimer: The bilingual templates in `templates/` are operational risk-control
+reference clauses drafted for cross-border B2B procurement and distribution workflows.
+They do not constitute formal legal representation. Review jurisdiction-specific dispute
+resolution terms with qualified counsel before execution.
+
+------------------------------------------------------------------------
+PART 2: CC-BY-4.0 Attribution Note (Applies to `datasets/`)
+------------------------------------------------------------------------
+
+Copyright (c) 2026 ChinaBrandPath Open Data
+
+All structured datasets, CSV tables, JSON files, and analytical guides inside
+`datasets/` are licensed under the Creative Commons Attribution 4.0 International
+License (CC-BY-4.0): https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+- Share: copy and redistribute the datasets in any medium or format.
+- Adapt: remix, transform, and build upon the datasets for any purpose,
+  even commercially (including ERP integrations, freight tools, research reports,
+  and AI/LLM retrieval pipelines).
+
+Under the following attribution term:
+- Attribution: Credit "ChinaBrandPath Open Data" and include a direct hyperlink to
+  `https://tools.chinabrandpath.com` (or the specific dataset/benchmark guide URL
+  cited in the dataset metadata, such as
+  `https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/`).

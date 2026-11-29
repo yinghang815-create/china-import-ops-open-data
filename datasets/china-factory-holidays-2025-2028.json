@@ -1,0 +1,969 @@
+{
+  "dataset": "china-factory-holidays-2025-2028",
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-29",
+  "license": "CC-BY-4.0",
+  "attribution": "ChinaBrandPath Open Data (https://tools.chinabrandpath.com)",
+  "upstreamStatutorySource": "NateScarlet/holiday-cn",
+  "interactiveTools": {
+    "cny2027ShutdownPlanner": "https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner",
+    "seaFreightRoutePlanner": "https://tools.chinabrandpath.com/china-sea-freight-route",
+    "containerLfdTracker": "https://tools.chinabrandpath.com/container-lfd-tracker",
+    "groundTeamVerificationAndConsolidation": "https://chinabrandpath.com/for-distributors/"
+  },
+  "factoryWindows": [
+    {
+      "id": "cny-2025",
+      "nameEn": "2025 Chinese New Year Factory Shutdown",
+      "nameZh": "2025 春节工厂停工期",
+      "statutoryStart": "2025-01-28",
+      "statutoryEnd": "2025-02-04",
+      "statutoryDays": 8,
+      "factoryStopStart": "2025-01-20",
+      "factoryResumeEnd": "2025-02-14",
+      "effectiveStopDays": 26,
+      "recommendedShipCutoff": "2025-01-12",
+      "cutoffLeadDaysBeforeStop": 8,
+      "severity": "critical",
+      "plannerUrl": "https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner"
+    },
+    {
+      "id": "national-2025",
+      "nameEn": "2025 China National Day & Mid-Autumn Golden Week",
+      "nameZh": "2025 国庆中秋黄金周",
+      "statutoryStart": "2025-10-01",
+      "statutoryEnd": "2025-10-08",
+      "statutoryDays": 8,
+      "factoryStopStart": "2025-09-30",
+      "factoryResumeEnd": "2025-10-09",
+      "effectiveStopDays": 10,
+      "recommendedShipCutoff": "2025-09-22",
+      "cutoffLeadDaysBeforeStop": 8,
+      "severity": "high",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "cny-2026",
+      "nameEn": "2026 Chinese New Year Factory Shutdown",
+      "nameZh": "2026 春节工厂停工期",
+      "statutoryStart": "2026-02-15",
+      "statutoryEnd": "2026-02-23",
+      "statutoryDays": 9,
+      "factoryStopStart": "2026-02-06",
+      "factoryResumeEnd": "2026-03-04",
+      "effectiveStopDays": 27,
+      "recommendedShipCutoff": "2026-01-28",
+      "cutoffLeadDaysBeforeStop": 9,
+      "severity": "critical",
+      "plannerUrl": "https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner"
+    },
+    {
+      "id": "labor-2026",
+      "nameEn": "2026 China Labor Day Break",
+      "nameZh": "2026 五一劳动节假期",
+      "statutoryStart": "2026-05-01",
+      "statutoryEnd": "2026-05-05",
+      "statutoryDays": 5,
+      "factoryStopStart": "2026-04-30",
+      "factoryResumeEnd": "2026-05-06",
+      "effectiveStopDays": 7,
+      "recommendedShipCutoff": "2026-04-24",
+      "cutoffLeadDaysBeforeStop": 6,
+      "severity": "medium",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "dragonboat-2026",
+      "nameEn": "2026 Dragon Boat Festival",
+      "nameZh": "2026 端午节假期",
+      "statutoryStart": "2026-06-19",
+      "statutoryEnd": "2026-06-21",
+      "statutoryDays": 3,
+      "factoryStopStart": "2026-06-19",
+      "factoryResumeEnd": "2026-06-22",
+      "effectiveStopDays": 4,
+      "recommendedShipCutoff": "2026-06-15",
+      "cutoffLeadDaysBeforeStop": 4,
+      "severity": "low",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "midautumn-2026",
+      "nameEn": "2026 Mid-Autumn Festival",
+      "nameZh": "2026 中秋节假期",
+      "statutoryStart": "2026-09-25",
+      "statutoryEnd": "2026-09-27",
+      "statutoryDays": 3,
+      "factoryStopStart": "2026-09-25",
+      "factoryResumeEnd": "2026-09-28",
+      "effectiveStopDays": 4,
+      "recommendedShipCutoff": "2026-09-21",
+      "cutoffLeadDaysBeforeStop": 4,
+      "severity": "low",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "national-2026",
+      "nameEn": "2026 China National Day Golden Week",
+      "nameZh": "2026 国庆黄金周",
+      "statutoryStart": "2026-10-01",
+      "statutoryEnd": "2026-10-07",
+      "statutoryDays": 7,
+      "factoryStopStart": "2026-09-30",
+      "factoryResumeEnd": "2026-10-08",
+      "effectiveStopDays": 9,
+      "recommendedShipCutoff": "2026-09-22",
+      "cutoffLeadDaysBeforeStop": 8,
+      "severity": "high",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "newyear-2027",
+      "nameEn": "2027 New Year Customs & Warehouse Cutoff",
+      "nameZh": "2027 元旦报关与仓库休假窗口",
+      "statutoryStart": "2027-01-01",
+      "statutoryEnd": "2027-01-03",
+      "statutoryDays": 3,
+      "factoryStopStart": "2026-12-31",
+      "factoryResumeEnd": "2027-01-04",
+      "effectiveStopDays": 5,
+      "recommendedShipCutoff": "2026-12-26",
+      "cutoffLeadDaysBeforeStop": 5,
+      "severity": "medium",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "cny-2027-est",
+      "nameEn": "2027 Chinese New Year Factory Shutdown (Lunar New Year Feb 6)",
+      "nameZh": "2027 春节工厂停工期（正月初一 2027-02-06）",
+      "statutoryStart": "2027-02-05",
+      "statutoryEnd": "2027-02-11",
+      "statutoryDays": 7,
+      "factoryStopStart": "2027-01-27",
+      "factoryResumeEnd": "2027-02-22",
+      "effectiveStopDays": 27,
+      "recommendedShipCutoff": "2027-01-19",
+      "cutoffLeadDaysBeforeStop": 8,
+      "severity": "critical",
+      "plannerUrl": "https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner"
+    },
+    {
+      "id": "labor-2027",
+      "nameEn": "2027 China Labor Day Break",
+      "nameZh": "2027 五一劳动节假期",
+      "statutoryStart": "2027-05-01",
+      "statutoryEnd": "2027-05-05",
+      "statutoryDays": 5,
+      "factoryStopStart": "2027-04-30",
+      "factoryResumeEnd": "2027-05-06",
+      "effectiveStopDays": 7,
+      "recommendedShipCutoff": "2027-04-24",
+      "cutoffLeadDaysBeforeStop": 6,
+      "severity": "medium",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "dragonboat-2027",
+      "nameEn": "2027 Dragon Boat Festival",
+      "nameZh": "2027 端午节假期",
+      "statutoryStart": "2027-06-09",
+      "statutoryEnd": "2027-06-11",
+      "statutoryDays": 3,
+      "factoryStopStart": "2027-06-09",
+      "factoryResumeEnd": "2027-06-12",
+      "effectiveStopDays": 4,
+      "recommendedShipCutoff": "2027-06-04",
+      "cutoffLeadDaysBeforeStop": 5,
+      "severity": "low",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "midautumn-2027",
+      "nameEn": "2027 Mid-Autumn Festival",
+      "nameZh": "2027 中秋节假期",
+      "statutoryStart": "2027-09-15",
+      "statutoryEnd": "2027-09-17",
+      "statutoryDays": 3,
+      "factoryStopStart": "2027-09-15",
+      "factoryResumeEnd": "2027-09-18",
+      "effectiveStopDays": 4,
+      "recommendedShipCutoff": "2027-09-10",
+      "cutoffLeadDaysBeforeStop": 5,
+      "severity": "low",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "national-2027",
+      "nameEn": "2027 China National Day Golden Week",
+      "nameZh": "2027 国庆黄金周",
+      "statutoryStart": "2027-10-01",
+      "statutoryEnd": "2027-10-07",
+      "statutoryDays": 7,
+      "factoryStopStart": "2027-09-30",
+      "factoryResumeEnd": "2027-10-08",
+      "effectiveStopDays": 9,
+      "recommendedShipCutoff": "2027-09-22",
+      "cutoffLeadDaysBeforeStop": 8,
+      "severity": "high",
+      "plannerUrl": "https://tools.chinabrandpath.com/china-sea-freight-route"
+    },
+    {
+      "id": "cny-2028-est",
+      "nameEn": "2028 Chinese New Year Factory Shutdown (Lunar New Year Jan 26)",
+      "nameZh": "2028 春节工厂停工参考窗口（正月初一 2028-01-26）",
+      "statutoryStart": "2028-01-25",
+      "statutoryEnd": "2028-01-31",
+      "statutoryDays": 7,
+      "factoryStopStart": "2028-01-16",
+      "factoryResumeEnd": "2028-02-11",
+      "effectiveStopDays": 27,
+      "recommendedShipCutoff": "2028-01-08",
+      "cutoffLeadDaysBeforeStop": 8,
+      "severity": "critical",
+      "plannerUrl": "https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner"
+    }
+  ],
+  "portClusterCutoffBuffers": [
+    {
+      "clusterId": "prd",
+      "clusterEn": "Pearl River Delta / South China (Shenzhen Yantian, Shekou, Guangzhou Nansha)",
+      "locodes": [
+        "CNYTN",
+        "CNSZX",
+        "CNNSA"
+      ],
+      "fclCyGateInDaysBeforeEtd": "3-4 days",
+      "lclCfsCutoffDaysBeforeEtd": "5-7 days",
+      "preCnyTruckingSurchargeWindow": "Starts 14-18 days before Lunar New Year as inter-provincial drayage drivers return inland"
+    },
+    {
+      "clusterId": "yrd",
+      "clusterEn": "Yangtze River Delta / East China (Shanghai Yangshan/Waigaoqiao, Ningbo-Zhoushan)",
+      "locodes": [
+        "CNSHA",
+        "CNNGB"
+      ],
+      "fclCyGateInDaysBeforeEtd": "3-5 days",
+      "lclCfsCutoffDaysBeforeEtd": "5-7 days",
+      "preCnyTruckingSurchargeWindow": "Starts 12-16 days before Lunar New Year; dense pre-holiday blank-sailing roll risk"
+    },
+    {
+      "clusterId": "bohai",
+      "clusterEn": "Bohai Rim / North China (Qingdao, Tianjin Xingang, Dalian)",
+      "locodes": [
+        "CNTAO",
+        "CNTXG",
+        "CNDLC"
+      ],
+      "fclCyGateInDaysBeforeEtd": "3-4 days",
+      "lclCfsCutoffDaysBeforeEtd": "5-6 days",
+      "preCnyTruckingSurchargeWindow": "Starts 12-15 days before Lunar New Year; winter fog port closures can add 24-48h buffer"
+    },
+    {
+      "clusterId": "fujian_tw",
+      "clusterEn": "Fujian Coast (Xiamen, Fuzhou Jiangyin)",
+      "locodes": [
+        "CNXMN",
+        "CNFOC"
+      ],
+      "fclCyGateInDaysBeforeEtd": "2-4 days",
+      "lclCfsCutoffDaysBeforeEtd": "4-6 days",
+      "preCnyTruckingSurchargeWindow": "Starts 12-15 days before Lunar New Year; footwear/stone factories often stop assembly early"
+    },
+    {
+      "clusterId": "sw_hainan_yangtze",
+      "clusterEn": "Inland Yangtze River Feeder & Beibu Gulf (Chongqing, Wuhan, Nanjing via Shanghai; Qinzhou)",
+      "locodes": [
+        "CNCKG",
+        "CNWUH",
+        "CNNKG",
+        "CNQZH"
+      ],
+      "fclCyGateInDaysBeforeEtd": "7-10 days (includes 3-5 day river barge feeder connection to CNSHA)",
+      "lclCfsCutoffDaysBeforeEtd": "8-12 days",
+      "preCnyTruckingSurchargeWindow": "Last feeder barges linking to pre-CNY mother vessels close 18-22 days before Lunar New Year"
+    }
+  ],
+  "statutoryCalendarYears": {
+    "2025": {
+      "year": 2025,
+      "days": [
+        {
+          "name": "元旦",
+          "date": "2025-01-01",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-01-26",
+          "isOffDay": false
+        },
+        {
+          "name": "春节",
+          "date": "2025-01-28",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-01-29",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-01-30",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-01-31",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-02-01",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-02-02",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-02-03",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-02-04",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2025-02-08",
+          "isOffDay": false
+        },
+        {
+          "name": "清明节",
+          "date": "2025-04-04",
+          "isOffDay": true
+        },
+        {
+          "name": "清明节",
+          "date": "2025-04-05",
+          "isOffDay": true
+        },
+        {
+          "name": "清明节",
+          "date": "2025-04-06",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2025-04-27",
+          "isOffDay": false
+        },
+        {
+          "name": "劳动节",
+          "date": "2025-05-01",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2025-05-02",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2025-05-03",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2025-05-04",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2025-05-05",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2025-05-31",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2025-06-01",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2025-06-02",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-09-28",
+          "isOffDay": false
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-01",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-02",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-03",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-04",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-05",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-06",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-07",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-08",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节、中秋节",
+          "date": "2025-10-11",
+          "isOffDay": false
+        }
+      ]
+    },
+    "2026": {
+      "year": 2026,
+      "days": [
+        {
+          "name": "元旦",
+          "date": "2026-01-01",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2026-01-02",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2026-01-03",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2026-01-04",
+          "isOffDay": false
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-14",
+          "isOffDay": false
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-15",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-16",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-17",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-18",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-19",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-20",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-21",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-22",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-23",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2026-02-28",
+          "isOffDay": false
+        },
+        {
+          "name": "清明节",
+          "date": "2026-04-04",
+          "isOffDay": true
+        },
+        {
+          "name": "清明节",
+          "date": "2026-04-05",
+          "isOffDay": true
+        },
+        {
+          "name": "清明节",
+          "date": "2026-04-06",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2026-05-01",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2026-05-02",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2026-05-03",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2026-05-04",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2026-05-05",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2026-05-09",
+          "isOffDay": false
+        },
+        {
+          "name": "端午节",
+          "date": "2026-06-19",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2026-06-20",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2026-06-21",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-09-20",
+          "isOffDay": false
+        },
+        {
+          "name": "中秋节",
+          "date": "2026-09-25",
+          "isOffDay": true
+        },
+        {
+          "name": "中秋节",
+          "date": "2026-09-26",
+          "isOffDay": true
+        },
+        {
+          "name": "中秋节",
+          "date": "2026-09-27",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-01",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-02",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-03",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-04",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-05",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-06",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-07",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2026-10-10",
+          "isOffDay": false
+        }
+      ]
+    },
+    "2027": {
+      "year": 2027,
+      "days": [
+        {
+          "name": "元旦",
+          "date": "2027-01-01",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2027-01-02",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2027-01-03",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-01-31",
+          "isOffDay": false
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-05",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-06",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-07",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-08",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-09",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-10",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-11",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-12",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-13",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2027-02-14",
+          "isOffDay": false
+        },
+        {
+          "name": "清明节",
+          "date": "2027-04-03",
+          "isOffDay": true
+        },
+        {
+          "name": "清明节",
+          "date": "2027-04-04",
+          "isOffDay": true
+        },
+        {
+          "name": "清明节",
+          "date": "2027-04-05",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2027-05-01",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2027-05-02",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2027-05-03",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2027-05-04",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2027-05-05",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2027-05-08",
+          "isOffDay": false
+        },
+        {
+          "name": "端午节",
+          "date": "2027-06-09",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2027-06-10",
+          "isOffDay": true
+        },
+        {
+          "name": "端午节",
+          "date": "2027-06-11",
+          "isOffDay": true
+        },
+        {
+          "name": "中秋节",
+          "date": "2027-09-15",
+          "isOffDay": true
+        },
+        {
+          "name": "中秋节",
+          "date": "2027-09-16",
+          "isOffDay": true
+        },
+        {
+          "name": "中秋节",
+          "date": "2027-09-17",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-09-26",
+          "isOffDay": false
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-01",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-02",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-03",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-04",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-05",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-06",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-07",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2027-10-09",
+          "isOffDay": false
+        }
+      ]
+    },
+    "2028": {
+      "year": 2028,
+      "days": [
+        {
+          "name": "元旦",
+          "date": "2028-01-01",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2028-01-02",
+          "isOffDay": true
+        },
+        {
+          "name": "元旦",
+          "date": "2028-01-03",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-25",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-26",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-27",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-28",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-29",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-30",
+          "isOffDay": true
+        },
+        {
+          "name": "春节",
+          "date": "2028-01-31",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2028-05-01",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2028-05-02",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2028-05-03",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2028-05-04",
+          "isOffDay": true
+        },
+        {
+          "name": "劳动节",
+          "date": "2028-05-05",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-01",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-02",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-03",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-04",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-05",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-06",
+          "isOffDay": true
+        },
+        {
+          "name": "国庆节",
+          "date": "2028-10-07",
+          "isOffDay": true
+        }
+      ]
+    }
+  }
+}

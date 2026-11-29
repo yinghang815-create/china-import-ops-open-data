@@ -1,0 +1,55 @@
+admin_code_6,uscc_enterprise_prefix_8,province_zh,province_en,city_or_hub_zh,city_or_hub_en,export_cluster,primary_export_categories,nearest_export_port_locode
+440300,91440300,广东省,Guangdong,广东省 深圳市,Shenzhen Municipality,Pearl River Delta (PRD),"Consumer electronics, PCBA, smart hardware, energy storage, LEDs, drones",CNYTN
+440306,91440306,广东省,Guangdong,广东省 深圳市 宝安区,Shenzhen · Bao'an District,Pearl River Delta (PRD),"Chargers, audio/TWS, CNC precision housings, smart home, 3D printers",CNSZX
+440307,91440307,广东省,Guangdong,广东省 深圳市 龙岗区,Shenzhen · Longgang District,Pearl River Delta (PRD),"Eyewear, networking hardware, industrial displays, lithium battery packs",CNYTN
+441900,91441900,广东省,Guangdong,广东省 东莞市,Dongguan Municipality,Pearl River Delta (PRD),"Injection molding, precision tooling, cables/harnesses, toys, footwear, furniture",CNYTN
+440600,91440600,广东省,Guangdong,广东省 佛山市,Foshan Municipality,Pearl River Delta (PRD),"Home appliances, commercial furniture, architectural ceramics, aluminum profiles",CNNSA
+440606,91440606,广东省,Guangdong,广东省 佛山市 顺德区,Foshan · Shunde District,Pearl River Delta (PRD),"Kitchen & small domestic appliances (espresso, air fryers, HVAC, refrigeration)",CNNSA
+440100,91440100,广东省,Guangdong,广东省 广州市,Guangzhou Municipality,Pearl River Delta (PRD),"Cosmetics/personal care, leather bags, apparel, commercial kitchen & stage lighting",CNNSA
+442000,91442000,广东省,Guangdong,广东省 中山市,Zhongshan Municipality (Guzhen / Xiaolan),Pearl River Delta (PRD),"Decorative & architectural lighting, smart door locks, hardware, gas appliances",CNNSA
+441300,91441300,广东省,Guangdong,广东省 惠州市,Huizhou Municipality,Pearl River Delta (PRD),"Lithium cells, automotive electronics, laser equipment, helmets & sports gear",CNYTN
+440700,91440700,广东省,Guangdong,广东省 江门市,Jiangmen Municipality,Pearl River Delta (PRD),"Stainless steel plumbing/faucets, sanitary ware, commercial catering equipment, motorcycles",CNNSA
+440400,91440400,广东省,Guangdong,广东省 珠海市,Zhuhai Municipality,Pearl River Delta (PRD),"Printer consumables, thermal printers, medical consumables, HVAC",CNNSA
+440515,91440515,广东省,Guangdong,广东省 汕头市 澄海区,Shantou · Chenghai District,Eastern Guangdong (Chaoshan),"Plastic & RC toys, STEM building blocks, educational games, confectionery packaging",CNYTN
+445100,91445100,广东省,Guangdong,广东省 潮州市,Chaozhou Municipality,Eastern Guangdong (Chaoshan),"Sanitary porcelain (toilets/basins), daily-use ceramic tableware, stainless cookware",CNXMN
+441700,91441700,广东省,Guangdong,广东省 阳江市,Yangjiang Municipality,Western Guangdong,"Kitchen knives, scissors, multi-tools, BBQ utensils, manicure sets",CNNSA
+330200,91330200,浙江省,Zhejiang,浙江省 宁波市,Ningbo Municipality,Yangtze River Delta (YRD),"Injection molding machines, stationery, outdoor gear, auto parts, die-casting",CNNGB
+330281,91330281,浙江省,Zhejiang,浙江省 宁波市 余姚市,Ningbo · Yuyao County-Level City,Yangtze River Delta (YRD),"Engineering plastics, precision molds, car accessories, outdoor LED work lights",CNNGB
+330282,91330282,浙江省,Zhejiang,浙江省 宁波市 慈溪市,Ningbo · Cixi County-Level City,Yangtze River Delta (YRD),"Personal care & laundry appliances, water dispensers, miniature bearings, sockets",CNNGB
+330782,91330782,浙江省,Zhejiang,浙江省 金华市 义乌市,Jinhua · Yiwu County-Level City,Central Zhejiang,"Fashion jewelry, seasonal decor, craft supplies, general merchandise, seamless activewear",CNNGB
+330784,91330784,浙江省,Zhejiang,浙江省 金华市 永康市,Jinhua · Yongkang County-Level City,Central Zhejiang,"Vacuum insulated stainless drinkware, cordless power tools, garden machinery, security doors",CNNGB
+330300,91330300,浙江省,Zhejiang,浙江省 温州市,Wenzhou Municipality,Southern Zhejiang,"Synthetic footwear, eyewear, packaging machinery, fluid valves, lighters",CNNGB
+330382,91330382,浙江省,Zhejiang,浙江省 温州市 乐清市,Wenzhou · Yueqing County-Level City,Southern Zhejiang,"Low-voltage circuit breakers (MCB/MCCB), relays, terminal blocks, solar PV combiners",CNNGB
+331000,91331000,浙江省,Zhejiang,浙江省 台州市,Taizhou Municipality (Huangyan / Wenling / Yuhuan),Coastal Zhejiang,"Large plastic injection molds, household storage, water pumps, brass plumbing valves",CNNGB
+330100,91330100,浙江省,Zhejiang,浙江省 杭州市,Hangzhou Municipality,Yangtze River Delta (YRD),"AIoT security cameras, industrial robotics, medical diagnostics, down apparel",CNNGB
+330400,91330400,浙江省,Zhejiang,浙江省 嘉兴市,Jiaxing Municipality (Tongxiang / Haining / Pinghu),Yangtze River Delta (YRD),"Knitwear, leather/fur outerwear, ride-on electric kids cars, luggage, fasteners",CNSHA
+330523,91330523,浙江省,Zhejiang,浙江省 湖州市 安吉县,Huzhou · Anji County,Yangtze River Delta (YRD),"Ergonomic office chairs, gaming chairs, barstools, bamboo home products",CNSHA
+330603,91330603,浙江省,Zhejiang,浙江省 绍兴市 柯桥区,Shaoxing · Keqiao District,Yangtze River Delta (YRD),"Woven & dyed apparel fabrics, curtains, upholstery textiles",CNNGB
+320500,91320500,江苏省,Jiangsu,江苏省 苏州市,Suzhou Municipality,Yangtze River Delta (YRD),"Cleanroom/medical devices, floor-care vacuums/robots, precision CNC, elevators, silk/textiles",CNSHA
+320583,91320583,江苏省,Jiangsu,江苏省 苏州市 昆山市,Suzhou · Kunshan County-Level City,Yangtze River Delta (YRD),"Laptop/IT enclosures, bicycles & e-bike frames, precision connectors, baby strollers",CNSHA
+320200,91320200,江苏省,Jiangsu,江苏省 无锡市,Wuxi Municipality,Yangtze River Delta (YRD),"Two-wheel electric scooters, stainless steel coils, heat exchangers, IoT sensors",CNSHA
+320400,91320400,江苏省,Jiangsu,江苏省 常州市,Changzhou Municipality,Yangtze River Delta (YRD),"Stepper/BLDC motors, EV battery components, SPC/laminate flooring, agricultural diesels",CNSHA
+320600,91320600,江苏省,Jiangsu,江苏省 南通市,Nantong Municipality,Yangtze River Delta (YRD),"Hotel & retail bedding/home textiles, dumbbells & commercial gym equipment, marine hardware",CNSHA
+321181,91321181,江苏省,Jiangsu,江苏省 镇江市 丹阳市,Zhenjiang · Danyang County-Level City,Yangtze River Delta (YRD),"Optical eyeglass lenses & frames, aftermarket automotive bumpers/lamps, diamond saw blades",CNSHA
+320100,91320100,江苏省,Jiangsu,江苏省 南京市,Nanjing Municipality,Yangtze River Delta (YRD),"Smart grid & power automation, industrial PLC, analytical instruments",CNSHA
+320300,91320300,江苏省,Jiangsu,江苏省 徐州市,Xuzhou Municipality,Northern Jiangsu,"Mini excavators, loaders, hydraulic cylinders, glass jars & bottles",CNLYG
+310115,91310115,上海市,Shanghai,上海市 浦东新区,Shanghai · Pudong New Area,Yangtze River Delta (YRD),"Semiconductor/lab equipment, biopharma devices, high-spec industrial valves",CNSHA
+310117,91310117,上海市,Shanghai,上海市 松江区,Shanghai · Songjiang District,Yangtze River Delta (YRD),"Industrial automation, air compressors, commercial weighing & POS terminals",CNSHA
+350200,91350200,福建省,Fujian,福建省 厦门市,Xiamen Municipality,Fujian / West Taiwan Strait,"Bathroom plumbing/showerheads, LED lamps, carbon-fiber sports gear, solar racking",CNXMN
+350582,91350582,福建省,Fujian,福建省 泉州市 晋江市,Quanzhou · Jinjiang County-Level City,Fujian / West Taiwan Strait,"Athletic sneakers, EVA sandals, performance sportswear, umbrellas, hygiene nonwovens",CNXMN
+350583,91350583,福建省,Fujian,福建省 泉州市 南安市,Quanzhou · Nan'an County-Level City,Fujian / West Taiwan Strait,"Brass faucets, angle valves, fire-protection valves, architectural stone",CNXMN
+350900,91350900,福建省,Fujian,福建省 宁德市,Ningde Municipality (incl. Fu’an Motor Hub),Fujian / West Taiwan Strait,"Lithium-ion power/ESS batteries, diesel generators, alternators, massage chairs",CNFOC
+370200,91370200,山东省,Shandong,山东省 青岛市,Qingdao Municipality,Bohai Rim / Shandong Peninsula,"White-goods refrigeration, commercial freezers, tires, false eyelashes, marine inflatables",CNTAO
+370600,91370600,山东省,Shandong,山东省 烟台市,Yantai Municipality,Bohai Rim / Shandong Peninsula,"Automotive brake rotors/pads, CNC lathes, polyurethane materials, cold-chain equipment",CNTAO
+370700,91370700,山东省,Shandong,山东省 潍坊市,Weifang Municipality,Bohai Rim / Shandong Peninsula,"Tractors, diesel engines, grooved pipe fittings, PVC hoses, workwear/PPE",CNTAO
+371300,91371300,山东省,Shandong,山东省 临沂市,Linyi Municipality,Bohai Rim / Shandong Peninsula,"Hand tools, plywood/OSB boards, abrasive wheels, PPE gloves",CNTAO
+120116,91120116,天津市,Tianjin,天津市 滨海新区,Tianjin · Binhai New Area,Bohai Rim / North China,"Bicycles, e-bikes, welded steel pipes, photovoltaic modules, industrial valves",CNTXG
+130408,91130408,河北省,Hebei,河北省 邯郸市 永年区,Handan · Yongnian District,Bohai Rim / North China,"Structural bolts, nuts, threaded rods, anchor fasteners",CNTXG
+131125,91131125,河北省,Hebei,河北省 衡水市 安平县,Hengshui · Anping County,Bohai Rim / North China,"Stainless steel woven wire mesh, welded fencing, perforated metal filters",CNTXG
+210200,91210200,辽宁省,Liaoning,辽宁省 大连市,Dalian Municipality,Northeast Industrial Belt,"5-axis CNC machine tools, heavy bearings, industrial refrigeration, forged flanges",CNDLC
+340100,91340100,安徽省,Anhui,安徽省 合肥市,Hefei Municipality,Central China / Wanjiang Belt,"Solar inverters, washing machines, display panels, smart EV components",CNSHA
+360200,91360200,江西省,Jiangxi,江西省 景德镇市,Jingdezhen Municipality,Central China,"Artisanal & hotelware porcelain, advanced technical ceramics",CNSHA
+410100,91410100,河南省,Henan,河南省 郑州市,Zhengzhou Municipality,Central Plains,"Smartphones, superhard diamond abrasives, mining/screening machinery, human hair wigs",CNTAO
+420100,91420100,湖北省,Hubei,湖北省 武汉市,Wuhan Municipality,Middle Yangtze,"Fiber-optic transceivers, laser cutting machines, nonwoven medical disposables, auto parts",CNSHA
+500100,91500100,重庆市,Chongqing,重庆市,Chongqing Municipality,Western China / China-Europe Rail Hub,"Portable generators, gasoline engines, motorcycles, notebooks, ATV/UTV",CNCKG
+510100,91510100,四川省,Sichuan,四川省 成都市,Chengdu Municipality,Western China / China-Europe Rail Hub,"Projectors, medical imaging, women’s footwear, optical components",CNCKG

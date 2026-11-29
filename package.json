@@ -1,0 +1,36 @@
+{
+  "name": "@chinabrandpath/china-import-ops-open-data",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Public cited open-data datasets (2025-2028 China factory shutdown windows, GB 32100-2015 18-digit USCC verification prefixes & 2026 manufacturer benchmark, 10-market tariff & de minimis rules) and production-grade bilingual EN/ZH China import defense templates maintained by ChinaBrandPath.",
+  "license": "(MIT AND CC-BY-4.0)",
+  "homepage": "https://tools.chinabrandpath.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yinghang815-create/china-import-ops-open-data.git"
+  },
+  "author": "ChinaBrandPath Open Data <partner@chinabrandpath.com> (https://chinabrandpath.com)",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-from-workbench.mjs",
+    "verify": "node scripts/verify-datasets.mjs"
+  },
+  "keywords": [
+    "china-import",
+    "landed-cost",
+    "uscc",
+    "gb-32100-2015",
+    "chinese-new-year-2027",
+    "factory-shutdown-calendar",
+    "de-minimis",
+    "section-321",
+    "mexico-pedimento-iva",
+    "aql-2-5",
+    "mold-tooling-agreement",
+    "lcl-freight-audit",
+    "supply-chain-open-data"
+  ]
+}
