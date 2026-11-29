@@ -1,13 +1,16 @@
 # Bilingual Anti-BEC Wire Change Video-Chop SOP & 48-Hour Deposit Recovery Notice
-# 防黑客篡改收款账户视频验章 SOP 暨定金失联 48 小时《民法典》催告函模板（中英双语版）
 
-> **Template ID:** `04-bec-wire-change-and-48h-deposit-recovery-sop` · **License:** MIT  
+> **Template ID:** `04-bec-wire-change-and-48h-deposit-recovery-sop` · **Format:** Bilingual English + Simplified Chinese (`EN/ZH`) · **License:** MIT  
 > **Risks Covered:**  
 > 1. **Business Email Compromise (BEC) Wire Interception:** Man-in-the-middle attackers registering lookalike domains (e.g., `@shenzhen-brand.co` instead of `@shenzhen-brand.com`) right before the 70% T/T balance wire and instructing buyers to wire funds to an unlinked Hong Kong, Singapore, or US shell account *"due to mainland tax audit or FX limit."*  
 > 2. **30% Deposit Non-Delivery / Supplier Ghosting:** Factory or trading intermediary missing shipment deadlines and ceasing responses after receiving a T/T deposit.  
 > **Companion Workbench Tools:** [China Supplier 18-Digit USCC & Beneficiary Verifier](https://tools.chinabrandpath.com/china-supplier-verifier) · [Sourcing Pitfall & 48h Deposit Rescue Triage](https://tools.chinabrandpath.com/sourcing-pitfall-rescue) · [BEC Bank Switch Guide](https://tools.chinabrandpath.com/pitfalls/bec-bank-account-switch) · [Deposit Non-Delivery Recovery Guide](https://tools.chinabrandpath.com/pitfalls/deposit-non-delivery-recovery)
 
 ---
+
+## Why Both English and Simplified Chinese Legal Blocks Are Included Below
+
+Both bank-account verification and pre-litigation deposit recovery in mainland China depend on Simplified Chinese statutory instruments: Chinese corporate banks, SAMR `12315` market regulators, CCPIT mediators, and PRC People's Courts require formal notices citing the supplier's exact Chinese legal name, **18-digit USCC**, **official red company chop (`Gongzhang`)**, and **PRC Civil Code Articles 509, 563, and 577**. Retaining the **Simplified Chinese legal blocks** below ensures immediate evidentiary admissibility in China without translation disputes.
 
 ## PART 1: Zero-Trust Anti-BEC Bank Account Change SOP (Live Red-Chop Video Protocol)
 

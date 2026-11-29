@@ -1,6 +1,6 @@
 {
   "dataset": "china-factory-holidays-2025-2028",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "lastUpdated": "2026-11-29",
   "license": "CC-BY-4.0",
   "attribution": "ChinaBrandPath Open Data (https://tools.chinabrandpath.com)",
@@ -15,7 +15,7 @@
     {
       "id": "cny-2025",
       "nameEn": "2025 Chinese New Year Factory Shutdown",
-      "nameZh": "2025 春节工厂停工期",
+      "statutoryLabel": "Spring Festival (Chunjie 2025)",
       "statutoryStart": "2025-01-28",
       "statutoryEnd": "2025-02-04",
       "statutoryDays": 8,
@@ -30,7 +30,7 @@
     {
       "id": "national-2025",
       "nameEn": "2025 China National Day & Mid-Autumn Golden Week",
-      "nameZh": "2025 国庆中秋黄金周",
+      "statutoryLabel": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu 2025)",
       "statutoryStart": "2025-10-01",
       "statutoryEnd": "2025-10-08",
       "statutoryDays": 8,
@@ -45,7 +45,7 @@
     {
       "id": "cny-2026",
       "nameEn": "2026 Chinese New Year Factory Shutdown",
-      "nameZh": "2026 春节工厂停工期",
+      "statutoryLabel": "Spring Festival (Chunjie 2026)",
       "statutoryStart": "2026-02-15",
       "statutoryEnd": "2026-02-23",
       "statutoryDays": 9,
@@ -60,7 +60,7 @@
     {
       "id": "labor-2026",
       "nameEn": "2026 China Labor Day Break",
-      "nameZh": "2026 五一劳动节假期",
+      "statutoryLabel": "Labor Day Break (Wuyi Laodongjie 2026)",
       "statutoryStart": "2026-05-01",
       "statutoryEnd": "2026-05-05",
       "statutoryDays": 5,
@@ -75,7 +75,7 @@
     {
       "id": "dragonboat-2026",
       "nameEn": "2026 Dragon Boat Festival",
-      "nameZh": "2026 端午节假期",
+      "statutoryLabel": "Dragon Boat Festival (Duanwu 2026)",
       "statutoryStart": "2026-06-19",
       "statutoryEnd": "2026-06-21",
       "statutoryDays": 3,
@@ -90,7 +90,7 @@
     {
       "id": "midautumn-2026",
       "nameEn": "2026 Mid-Autumn Festival",
-      "nameZh": "2026 中秋节假期",
+      "statutoryLabel": "Mid-Autumn Festival (Zhongqiu 2026)",
       "statutoryStart": "2026-09-25",
       "statutoryEnd": "2026-09-27",
       "statutoryDays": 3,
@@ -105,7 +105,7 @@
     {
       "id": "national-2026",
       "nameEn": "2026 China National Day Golden Week",
-      "nameZh": "2026 国庆黄金周",
+      "statutoryLabel": "National Day Golden Week (Guoqing 2026)",
       "statutoryStart": "2026-10-01",
       "statutoryEnd": "2026-10-07",
       "statutoryDays": 7,
@@ -120,7 +120,7 @@
     {
       "id": "newyear-2027",
       "nameEn": "2027 New Year Customs & Warehouse Cutoff",
-      "nameZh": "2027 元旦报关与仓库休假窗口",
+      "statutoryLabel": "New Year's Day Statutory Break (Yuandan 2027)",
       "statutoryStart": "2027-01-01",
       "statutoryEnd": "2027-01-03",
       "statutoryDays": 3,
@@ -135,7 +135,7 @@
     {
       "id": "cny-2027-est",
       "nameEn": "2027 Chinese New Year Factory Shutdown (Lunar New Year Feb 6)",
-      "nameZh": "2027 春节工厂停工期（正月初一 2027-02-06）",
+      "statutoryLabel": "Spring Festival (Chunjie — Lunar New Year Day 2027-02-06)",
       "statutoryStart": "2027-02-05",
       "statutoryEnd": "2027-02-11",
       "statutoryDays": 7,
@@ -150,7 +150,7 @@
     {
       "id": "labor-2027",
       "nameEn": "2027 China Labor Day Break",
-      "nameZh": "2027 五一劳动节假期",
+      "statutoryLabel": "Labor Day Break (Wuyi Laodongjie 2027)",
       "statutoryStart": "2027-05-01",
       "statutoryEnd": "2027-05-05",
       "statutoryDays": 5,
@@ -165,7 +165,7 @@
     {
       "id": "dragonboat-2027",
       "nameEn": "2027 Dragon Boat Festival",
-      "nameZh": "2027 端午节假期",
+      "statutoryLabel": "Dragon Boat Festival (Duanwu 2027)",
       "statutoryStart": "2027-06-09",
       "statutoryEnd": "2027-06-11",
       "statutoryDays": 3,
@@ -180,7 +180,7 @@
     {
       "id": "midautumn-2027",
       "nameEn": "2027 Mid-Autumn Festival",
-      "nameZh": "2027 中秋节假期",
+      "statutoryLabel": "Mid-Autumn Festival (Zhongqiu 2027)",
       "statutoryStart": "2027-09-15",
       "statutoryEnd": "2027-09-17",
       "statutoryDays": 3,
@@ -195,7 +195,7 @@
     {
       "id": "national-2027",
       "nameEn": "2027 China National Day Golden Week",
-      "nameZh": "2027 国庆黄金周",
+      "statutoryLabel": "National Day Golden Week (Guoqing 2027)",
       "statutoryStart": "2027-10-01",
       "statutoryEnd": "2027-10-07",
       "statutoryDays": 7,
@@ -210,7 +210,7 @@
     {
       "id": "cny-2028-est",
       "nameEn": "2028 Chinese New Year Factory Shutdown (Lunar New Year Jan 26)",
-      "nameZh": "2028 春节工厂停工参考窗口（正月初一 2028-01-26）",
+      "statutoryLabel": "Spring Festival (Chunjie — Lunar New Year Day 2028-01-26)",
       "statutoryStart": "2028-01-25",
       "statutoryEnd": "2028-01-31",
       "statutoryDays": 7,
@@ -289,167 +289,167 @@
       "year": 2025,
       "days": [
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2025-01-01",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-01-26",
           "isOffDay": false
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-01-28",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-01-29",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-01-30",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-01-31",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-02-01",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-02-02",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-02-03",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-02-04",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2025-02-08",
           "isOffDay": false
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2025-04-04",
           "isOffDay": true
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2025-04-05",
           "isOffDay": true
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2025-04-06",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2025-04-27",
           "isOffDay": false
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2025-05-01",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2025-05-02",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2025-05-03",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2025-05-04",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2025-05-05",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2025-05-31",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2025-06-01",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2025-06-02",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-09-28",
           "isOffDay": false
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-01",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-02",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-03",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-04",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-05",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-06",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-07",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-08",
           "isOffDay": true
         },
         {
-          "name": "国庆节、中秋节",
+          "name": "National Day & Mid-Autumn Golden Week (Guoqing & Zhongqiu)",
           "date": "2025-10-11",
           "isOffDay": false
         }
@@ -459,197 +459,197 @@
       "year": 2026,
       "days": [
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2026-01-01",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2026-01-02",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2026-01-03",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2026-01-04",
           "isOffDay": false
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-14",
           "isOffDay": false
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-15",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-16",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-17",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-18",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-19",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-20",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-21",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-22",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-23",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2026-02-28",
           "isOffDay": false
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2026-04-04",
           "isOffDay": true
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2026-04-05",
           "isOffDay": true
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2026-04-06",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2026-05-01",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2026-05-02",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2026-05-03",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2026-05-04",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2026-05-05",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2026-05-09",
           "isOffDay": false
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2026-06-19",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2026-06-20",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2026-06-21",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-09-20",
           "isOffDay": false
         },
         {
-          "name": "中秋节",
+          "name": "Mid-Autumn Festival (Zhongqiu)",
           "date": "2026-09-25",
           "isOffDay": true
         },
         {
-          "name": "中秋节",
+          "name": "Mid-Autumn Festival (Zhongqiu)",
           "date": "2026-09-26",
           "isOffDay": true
         },
         {
-          "name": "中秋节",
+          "name": "Mid-Autumn Festival (Zhongqiu)",
           "date": "2026-09-27",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-01",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-02",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-03",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-04",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-05",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-06",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-07",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2026-10-10",
           "isOffDay": false
         }
@@ -659,192 +659,192 @@
       "year": 2027,
       "days": [
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2027-01-01",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2027-01-02",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2027-01-03",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-01-31",
           "isOffDay": false
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-05",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-06",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-07",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-08",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-09",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-10",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-11",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-12",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-13",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2027-02-14",
           "isOffDay": false
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2027-04-03",
           "isOffDay": true
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2027-04-04",
           "isOffDay": true
         },
         {
-          "name": "清明节",
+          "name": "Qingming Festival (Tomb-Sweeping Day)",
           "date": "2027-04-05",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2027-05-01",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2027-05-02",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2027-05-03",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2027-05-04",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2027-05-05",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2027-05-08",
           "isOffDay": false
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2027-06-09",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2027-06-10",
           "isOffDay": true
         },
         {
-          "name": "端午节",
+          "name": "Dragon Boat Festival (Duanwu)",
           "date": "2027-06-11",
           "isOffDay": true
         },
         {
-          "name": "中秋节",
+          "name": "Mid-Autumn Festival (Zhongqiu)",
           "date": "2027-09-15",
           "isOffDay": true
         },
         {
-          "name": "中秋节",
+          "name": "Mid-Autumn Festival (Zhongqiu)",
           "date": "2027-09-16",
           "isOffDay": true
         },
         {
-          "name": "中秋节",
+          "name": "Mid-Autumn Festival (Zhongqiu)",
           "date": "2027-09-17",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-09-26",
           "isOffDay": false
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-01",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-02",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-03",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-04",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-05",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-06",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-07",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2027-10-09",
           "isOffDay": false
         }
@@ -854,112 +854,112 @@
       "year": 2028,
       "days": [
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2028-01-01",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2028-01-02",
           "isOffDay": true
         },
         {
-          "name": "元旦",
+          "name": "New Year's Day (Yuandan)",
           "date": "2028-01-03",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-25",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-26",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-27",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-28",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-29",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-30",
           "isOffDay": true
         },
         {
-          "name": "春节",
+          "name": "Spring Festival (Chunjie)",
           "date": "2028-01-31",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2028-05-01",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2028-05-02",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2028-05-03",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2028-05-04",
           "isOffDay": true
         },
         {
-          "name": "劳动节",
+          "name": "Labor Day (Laodongjie)",
           "date": "2028-05-05",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-01",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-02",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-03",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-04",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-05",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-06",
           "isOffDay": true
         },
         {
-          "name": "国庆节",
+          "name": "National Day Golden Week (Guoqing)",
           "date": "2028-10-07",
           "isOffDay": true
         }

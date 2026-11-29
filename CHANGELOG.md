@@ -4,15 +4,29 @@ All notable changes to the **ChinaBrandPath China Import Operations Open Data & 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.0] - 2026-11-29
+
+### Added
+
+- **Full 11-Language README Suite (`i18n/README.<lang>.md`)**:
+  - Added native B2B localized repository documentation across all 10 non-English ChinaBrandPath languages (`es`, `fr`, `pt`, `de`, `ja`, `ar`, `id`, `hi`, `ru`, `zh-cn`) alongside the pure-English root `README.md`, with top language switcher navigation and localized deep links to `tools.chinabrandpath.com/?lang=<code>` and `chinabrandpath.com/<code>/`.
+
+### Changed
+
+- **100% Pure-English Normalization Across Root `README.md` & `datasets/*`**:
+  - Replaced raw Chinese/Japanese characters in `datasets/china-factory-holidays-2025-2028.{json,csv,md}`, `datasets/china-uscc-province-Manufacturing-prefixes.csv`, `datasets/china-uscc-verification-guide.md`, `datasets/tariff-de-minimis-10-markets-2026.{json,csv,md}`, and root `README.md` body text with clean English and romanized Pinyin statutory labels (`Spring Festival (Chunjie)`, `National Day Golden Week (Guoqing)`, `Unified Social Credit Code`, `Gongzhang`, `Direct Manufacturing / Production Scope`, `Importer of Record (ACP/IOR)`, `Japanese Consumption Tax (JCT 10%)`).
+  - Added explicit English legal admissibility headings in `templates/bilingual-china-import-defense/*.md` explaining why dual English + Simplified Chinese clauses are retained for PRC People's Court and `Gongzhang` contract enforcement.
+  - Upgraded `scripts/verify-datasets.mjs` to enforce zero CJK characters across `datasets/*` and root `README.md` body text, plus automated verification of all 10 `i18n/README.<lang>.md` files and multilingual positioning redlines.
+
 ## [1.0.0] - 2026-11-29
 
 ### Added
 
-- **China Factory Holiday & Port Cutoff Windows (2025–2028)** (`datasets/china-factory-holidays-2025-2028.json`, `.csv`, `.md`):
-  - Full statutory off-day/workday adjustment calendar (`2025`–`2028`) plus 14 operational factory shutdown windows (`cny-2025` through `cny-2028-est`), including `cny-2026`, `cny-2027-est` (Lunar New Year Feb 6, 2027; factory stop Jan 27 – Feb 22, 2027; recommended ship cutoff Jan 19, 2027), `national-2026`, `national-2027`, and `cny-2028-est`.
+- **China Factory Holiday & Port Cutoff Windows (2025-2028)** (`datasets/china-factory-holidays-2025-2028.json`, `.csv`, `.md`):
+  - Full statutory off-day/workday adjustment calendar (`2025`-`2028`) plus 14 operational factory shutdown windows (`cny-2025` through `cny-2028-est`), including `cny-2026`, `cny-2027-est` (Lunar New Year Feb 6, 2027; factory stop Jan 27 - Feb 22, 2027; recommended ship cutoff Jan 19, 2027), `national-2026`, `national-2027`, and `cny-2028-est`.
   - China export port cluster cutoff buffer guidance (Pearl River Delta, Yangtze River Delta, Bohai Rim, Fujian, and Yangtze River feeder ports).
 - **China 18-Digit USCC Verification Guide & Manufacturing Prefixes** (`datasets/china-uscc-province-Manufacturing-prefixes.csv`, `datasets/china-uscc-verification-guide.md`):
-  - Complete **GB 32100-2015** 18-digit Unified Social Credit Code (`统一社会信用代码`) anatomy and **MOD 31** weighted check-digit algorithm with zero-dependency JavaScript reference implementation.
+  - Complete **GB 32100-2015** 18-digit Unified Social Credit Code (*Tongyi Shehui Xinyong Daima*) anatomy and **MOD 31** weighted check-digit algorithm with zero-dependency JavaScript reference implementation.
   - 54 major Chinese export manufacturing province and prefecture/county 6-digit administrative codes (`91XXXXXX` enterprise prefixes) synced from `cnAdminCodes.json`, mapped to export industrial clusters and nearest UN/LOCODE sea ports.
   - Summary of the **2026 USCC Manufacturer vs. OEM Brand Benchmark** across **1,190 Chinese export brands** (**1,089 verified USCCs**: **81.0% direct manufacturers** vs. **19.0% asset-light OEM brand firms**).
 - **10-Market Tariff, VAT Recoverability & De Minimis Reference (2026)** (`datasets/tariff-de-minimis-10-markets-2026.json`, `.csv`, `.md`):

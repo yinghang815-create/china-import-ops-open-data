@@ -1,11 +1,14 @@
 # Bilingual ISO 2859-1 AQL 2.5 & Golden-Sample Weight Pre-Shipment Balance Clause
-# 装船前 ISO 2859-1 AQL 2.5 抽检合格暨封样毛重核验挂钩 70% 尾款采购条款（中英双语版）
 
-> **Template ID:** `02-aql-25-pre-shipment-balance-clause` · **License:** MIT  
+> **Template ID:** `02-aql-25-pre-shipment-balance-clause` · **Format:** Bilingual English + Simplified Chinese (`EN/ZH`) · **License:** MIT  
 > **Risk Prevented:** "Golden Sample vs. Bulk Bait-and-Switch" — factories shipping spotless air-freighted samples, then silently downgrading internal copper windings, lithium cell capacity, stainless gauge, or ABS wall thickness right before demanding the 70% T/T balance against studio carton photos.  
 > **Companion Workbench Tools:** [ISO 2859-1 AQL Sample Size & Defect Calculator](https://tools.chinabrandpath.com/aql-inspection-audit) · [Sample vs. Bulk Bait-Switch Defense Guide](https://tools.chinabrandpath.com/pitfalls/quality-sample-vs-bulk-bait-switch) · [ChinaBrandPath for Distributors (China Ground Team QC)](https://chinabrandpath.com/for-distributors/)
 
 ---
+
+## Why Both English and Simplified Chinese Legal Blocks Are Included Below
+
+Chinese factory production supervisors, QC managers, and domestic sub-suppliers operate in Simplified Chinese under PRC national standard **GB/T 2828.1-2012** (equivalent to ISO 2859-1). Keeping the **Simplified Chinese legal block** directly below each English clause ensures your quality tolerances, weight-audit gates, and re-inspection cost deductions are legally binding under PRC contract law when stamped with the supplier's **official red company chop (`Gongzhang`)**—and prevents export sales reps from omitting inspection conditions when translating internal work orders for the assembly line.
 
 ## Why Studio Carton Photos Never Suffice
 

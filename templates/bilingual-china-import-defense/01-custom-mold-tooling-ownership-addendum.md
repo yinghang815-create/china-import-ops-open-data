@@ -1,11 +1,14 @@
 # Bilingual Custom Mold & Tooling Ownership, Bailment & Release Addendum
-# 定制模具及工装所有权、保管与无条件返还补充协议（中英双语版）
 
-> **Template ID:** `01-custom-mold-tooling-ownership-addendum` · **License:** MIT  
+> **Template ID:** `01-custom-mold-tooling-ownership-addendum` · **Format:** Bilingual English + Simplified Chinese (`EN/ZH`) · **License:** MIT  
 > **Risk Prevented:** OEM factory holding custom injection/die-casting molds hostage after sudden 20%–30% unit price hikes, or secretly using buyer-funded cavities to supply competing importers.  
 > **Companion Workbench Tools:** [Custom Mold & Tooling Hostage Guide](https://tools.chinabrandpath.com/pitfalls/mold-tooling-ownership-hostage) · [Bilingual Distribution & OEM Agreement Auditor](https://tools.chinabrandpath.com/distribution-agreement-auditor) · [China Supplier 18-Digit USCC Verifier](https://tools.chinabrandpath.com/china-supplier-verifier)
 
 ---
+
+## Why Both English and Simplified Chinese Legal Blocks Are Included Below
+
+Under People's Republic of China (PRC) judicial and workshop enforcement practice, an English-only Purchase Order cannot be submitted directly for rapid pre-litigation property preservation (`Suqian Caichan Baoquan`) or immediate factory-floor mold release without certified court translation delays and interpretation disputes. Including the authoritative **Simplified Chinese legal text** alongside the English clauses—executed with the supplier's exact SAMR registered name, **18-digit USCC**, and wet **official red company chop (`Gongzhang`)**—makes buyer title directly enforceable before PRC People's Courts and unmistakable to workshop managers.
 
 ## When & How to Use This Addendum
 

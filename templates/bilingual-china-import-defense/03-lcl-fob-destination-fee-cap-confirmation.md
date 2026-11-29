@@ -1,11 +1,14 @@
 # Bilingual LCL Ocean Freight FOB Conversion & Destination Fee Cap Confirmation
-# 拼箱海运（LCL）改按 FOB 交货暨目的港拆箱杂费封顶确认函（中英双语版）
 
-> **Template ID:** `03-lcl-fob-destination-fee-cap-confirmation` · **License:** MIT  
+> **Template ID:** `03-lcl-fob-destination-fee-cap-confirmation` · **Format:** Bilingual English + Simplified Chinese (`EN/ZH`) · **License:** MIT  
 > **Risk Prevented:** Predatory `$0–$25/CBM` (or "free ocean freight") CIF/CFR China LCL quotes where origin consolidators kick back rebates to the seller's shipping clerk, then hold your arrived cargo hostage at the destination CFS warehouse for **$1,800–$3,500+ in inflated CISF, DDC, deconsolidation, handling, and Delivery Order (`D/O`) release fees**.  
 > **Companion Workbench Tools:** [LCL Freight Quote & Port Fee Trap Auditor](https://tools.chinabrandpath.com/lcl-quote-audit) · [$5/CBM LCL Bait & Port Hold Defense Guide](https://tools.chinabrandpath.com/pitfalls/lcl-freight-port-fee-trap) · [Container & LCL Last Free Day (LFD) Tracker](https://tools.chinabrandpath.com/container-lfd-tracker)
 
 ---
+
+## Why Both English and Simplified Chinese Legal Blocks Are Included Below
+
+Origin LCL freight booking in mainland China is handled by domestic logistics clerks and NVOCC booking desks working in Simplified Chinese. Including the **Simplified Chinese legal confirmation block** below—executed under the supplier's **18-digit USCC** and **official red company chop (`Gongzhang`)**—explicitly bars Chinese origin-rebate (`Tuiyong`) consolidators in the exact industry terms used by Shenzhen, Ningbo, Shanghai, and Qingdao freight forwarders, and makes any excess destination fee set-off directly enforceable in mainland China.
 
 ## How the `$5/CBM` CIF LCL Trap Works
 
