@@ -2,6 +2,7 @@
 
 [**English**](./README.md) · [Español](./i18n/README.es.md) · [Français](./i18n/README.fr.md) · [Português](./i18n/README.pt.md) · [Deutsch](./i18n/README.de.md) · [日本語](./i18n/README.ja.md) · [العربية](./i18n/README.ar.md) · [Bahasa Indonesia](./i18n/README.id.md) · [हिन्दी](./i18n/README.hi.md) · [Русский](./i18n/README.ru.md) · [简体中文](./i18n/README.zh-cn.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25382298.svg)](https://doi.org/10.5281/zenodo.25382298)
 [![Importer Workbench](https://img.shields.io/badge/Live_Workbench-tools.chinabrandpath.com-0f766e?style=flat-square)](https://tools.chinabrandpath.com)
 [![Verified Brand Distribution](https://img.shields.io/badge/Brand_Distribution-chinabrandpath.com-1d4ed8?style=flat-square)](https://chinabrandpath.com/for-distributors/)
 [![Datasets License: CC BY 4.0](https://img.shields.io/badge/Datasets-CC_BY_4.0-f59e0b?style=flat-square)](./LICENSE)
@@ -158,7 +159,7 @@ china-import-ops-open-data/
 If you use these datasets, USCC empirical benchmarks, or tariff tables in research, supply-chain software, or AI retrieval workflows, please cite:
 
 **APA / Markdown Attribution:**
-> ChinaBrandPath Open Data (2026). *China Import Operations Open Data & Bilingual Defense Templates (v1.2.0)*. Retrieved from https://tools.chinabrandpath.com and https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/
+> ChinaBrandPath Open Data (2026). *China Import Operations Open Data & Bilingual Defense Templates (v1.2.1)*. Zenodo. https://doi.org/10.5281/zenodo.25382298 (Interactive workbench: https://tools.chinabrandpath.com)
 
 **BibTeX:**
 ```bibtex
@@ -167,9 +168,10 @@ If you use these datasets, USCC empirical benchmarks, or tariff tables in resear
   title        = {China Import Operations Open Data \& Bilingual Defense Templates},
   year         = {2026},
   month        = dec,
-  version      = {1.2.0},
-  publisher    = {ChinaBrandPath},
-  url          = {https://tools.chinabrandpath.com},
-  note         = {Datasets licensed under CC-BY-4.0; scripts and bilingual templates under MIT. Machine-readable citation metadata in CITATION.cff}
+  version      = {1.2.1},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25382298},
+  url          = {https://doi.org/10.5281/zenodo.25382298},
+  note         = {Datasets licensed under CC-BY-4.0; scripts and bilingual templates under MIT. Interactive calculators at https://tools.chinabrandpath.com}
 }
 ```

@@ -34,7 +34,8 @@ keywords:
   - incoterms
   - international-trade
 license: CC-BY-4.0
-version: "1.2.0"
+doi: "10.5281/zenodo.25382298"
+version: "1.2.1"
 date-released: "2026-12-18"
 references:
   - type: article
