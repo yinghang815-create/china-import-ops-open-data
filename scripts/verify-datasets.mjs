@@ -27,6 +27,8 @@ const LOCALIZED_LANG_CODES = ['es', 'fr', 'pt', 'de', 'ja', 'ar', 'id', 'hi', 'r
 const REQUIRED_FILES = [
   'package.json',
   '.gitignore',
+  '.zenodo.json',
+  'CITATION.cff',
   'LICENSE',
   'CHANGELOG.md',
   'README.md',
@@ -37,6 +39,7 @@ const REQUIRED_FILES = [
   'datasets/china-factory-holidays-2025-2028.md',
   'datasets/china-uscc-province-Manufacturing-prefixes.csv',
   'datasets/china-uscc-verification-guide.md',
+  'datasets/platform-directory-snapshot.json',
   'datasets/tariff-de-minimis-10-markets-2026.json',
   'datasets/tariff-de-minimis-10-markets-2026.csv',
   'datasets/tariff-de-minimis-10-markets-2026.md',
@@ -273,6 +276,16 @@ function main() {
             errors.push(
               `Expected exactly 10 markets (${expectedCodes.join(',')}) in ${relPath}, found: ${actualCodes.join(',')}`
             );
+          }
+        }
+        if (relPath === 'datasets/platform-directory-snapshot.json') {
+          const live = parsed.liveDirectoryCounts || {};
+          const cohort = parsed.auditedUsccCohortBenchmark || {};
+          if (!Number.isInteger(live.verifiedExportBrands) || live.verifiedExportBrands < 1200) {
+            errors.push(`Invalid verifiedExportBrands in ${relPath}`);
+          }
+          if (cohort.auditedBrands !== 1190 || cohort.verifiedMainlandUsccs !== 1089) {
+            errors.push(`Audited USCC cohort fields mismatch in ${relPath}`);
           }
         }
         if (relPath === 'package.json') {

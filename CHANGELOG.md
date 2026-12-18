@@ -4,6 +4,19 @@ All notable changes to the **ChinaBrandPath China Import Operations Open Data & 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.0] - 2026-12-18
+
+### Added
+
+- **Live Verified Directory Snapshot (`datasets/platform-directory-snapshot.json`)**:
+  - Added machine-readable live scale snapshot verified against `chinabrandpath.com/sitemap_index.xml` on `2026-12-18`: **1,290 verified Chinese export brands**, **421 active distributor opportunities**, **39 importer guides**, and **17 industry cases** across 11 languages, explicitly distinguished from the audited November 2026 USCC registry cohort (`n = 1,190` brands / `1,089` verified mainland USCCs: `81.0%` direct manufacturers vs. `19.0%` asset-light OEMs).
+- **Zenodo DOI & Academic Citation Metadata (`CITATION.cff`, `.zenodo.json`)**:
+  - Added standard `CITATION.cff` (`v1.2.0`) and `.zenodo.json` metadata so GitHub releases automatically mint citable Zenodo DOIs and render GitHub's native "Cite this repository" panel.
+
+### Changed
+
+- Updated `README.md`, `datasets/china-uscc-verification-guide.md`, `package.json`, and `scripts/verify-datasets.mjs` to track and validate the new live directory snapshot and academic citation files.
+
 ## [1.1.0] - 2026-11-29
 
 ### Added

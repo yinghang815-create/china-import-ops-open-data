@@ -6,13 +6,13 @@
 [![Verified Brand Distribution](https://img.shields.io/badge/Brand_Distribution-chinabrandpath.com-1d4ed8?style=flat-square)](https://chinabrandpath.com/for-distributors/)
 [![Datasets License: CC BY 4.0](https://img.shields.io/badge/Datasets-CC_BY_4.0-f59e0b?style=flat-square)](./LICENSE)
 [![Code & Templates: MIT](https://img.shields.io/badge/Code_%26_Templates-MIT-10b981?style=flat-square)](./LICENSE)
-[![Last Updated](https://img.shields.io/badge/Updated-2026--11--29-475569?style=flat-square)](./CHANGELOG.md)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--18-475569?style=flat-square)](./CHANGELOG.md)
 
 Public, cited, machine-readable datasets (`JSON` / `CSV` / `Markdown`) and copy-paste **Bilingual English-Chinese (`EN/ZH`) operational defense templates** for overseas importers, regional B2B distributors, customs analysts, and supply-chain developers importing from mainland China.
 
 Maintained by **ChinaBrandPath**:
-- **[tools.chinabrandpath.com](https://tools.chinabrandpath.com)** — Free, zero-login, browser-local importer workbench (landed-cost math, 18-digit USCC verification, CNY shutdown backwards scheduling, LCL port-fee auditing, ISO 2859-1 AQL sampling, and sourcing incident rescue).
-- **[chinabrandpath.com](https://chinabrandpath.com/for-distributors/)** — Verified Chinese SMB brand distribution platform backed by an on-the-ground **China Ground Team** (physical factory verification, multi-brand sample consolidation, pre-shipment AQL inspection, and transparent FOB/CIF/DDP fulfillment).
+- **[tools.chinabrandpath.com](https://tools.chinabrandpath.com)**: Free, zero-login, browser-local importer workbench (landed-cost math, 18-digit USCC verification, CNY shutdown backwards scheduling, LCL port-fee auditing, ISO 2859-1 AQL sampling, and sourcing incident rescue).
+- **[chinabrandpath.com](https://chinabrandpath.com/for-distributors/)**: Verified Chinese SMB brand distribution platform backed by an on-the-ground **China Ground Team** (physical factory verification, multi-brand sample consolidation, pre-shipment AQL inspection, and transparent FOB/CIF/DDP fulfillment).
 
 ---
 
@@ -34,7 +34,7 @@ All structured datasets are released under **CC-BY-4.0**, formatted in 100% pure
 | Dataset Domain | Machine-Readable Files | Human-Readable Guide | Core Coverage & Highlights |
 | :--- | :--- | :--- | :--- |
 | **China Factory Holidays & Port Cutoffs (2025-2028)** | [JSON](./datasets/china-factory-holidays-2025-2028.json) · [CSV](./datasets/china-factory-holidays-2025-2028.csv) | [Markdown Table & Port Buffers](./datasets/china-factory-holidays-2025-2028.md) | 14 operational factory shutdown windows (`cny-2025` to `cny-2028-est`), statutory vs. real 27-day floor stops, **CNY 2027 cutoff (`2027-01-19`)**, and FCL/LCL port cluster buffers. |
-| **China 18-Digit USCC Prefixes & 2026 Manufacturer Benchmark** | [CSV (54 Hubs)](./datasets/china-uscc-province-Manufacturing-prefixes.csv) | [GB 32100-2015 Verification Guide](./datasets/china-uscc-verification-guide.md) | **GB 32100-2015** `MOD 31` checksum math, 54 export manufacturing `91XXXXXX` prefixes (`Shenzhen`, `Foshan`, `Taizhou`, `Yiwu`), and the **2026 benchmark across 1,190 Chinese export brands** (`81.0%` direct factories vs. `19.0%` asset-light OEM brands). |
+| **China 18-Digit USCC Prefixes & 2026 Manufacturer Benchmark** | [CSV (54 Hubs)](./datasets/china-uscc-province-Manufacturing-prefixes.csv) · [Live Snapshot JSON](./datasets/platform-directory-snapshot.json) | [GB 32100-2015 Verification Guide](./datasets/china-uscc-verification-guide.md) | **GB 32100-2015** `MOD 31` checksum math, 54 export manufacturing `91XXXXXX` prefixes (`Shenzhen`, `Foshan`, `Taizhou`, `Yiwu`), audited Nov 2026 USCC cohort (`n = 1,190` brands / `1,089` verified USCCs: `81.0%` direct factories vs. `19.0%` asset-light OEM brands), and rolling live directory snapshot (`1,290` published brands & `421` active distributor opportunities as of `2026-12-18`, updated daily). |
 | **10-Market Tariff, VAT Recoverability & De Minimis (2026)** | [JSON](./datasets/tariff-de-minimis-10-markets-2026.json) · [CSV](./datasets/tariff-de-minimis-10-markets-2026.csv) | [10-Market Matrix & Formulas](./datasets/tariff-de-minimis-10-markets-2026.md) | `US, MX, DE, GB, SA, IN, BR, JP, ID, RU` customs valuation (`FOB` vs. `CIF`), B2B input-VAT recoverability, **US Section 321 ($800) removal on China origin**, **Mexico 16% IVA `Pedimento` `RFC` rules**, and compliance marks. |
 
 ---
@@ -60,9 +60,11 @@ Production-grade **Bilingual English-Chinese (`EN/ZH`)** contract addenda, PO cl
 - **Effective Export Factory Shutdown:** **`2027-01-27` to `2027-02-22` (27 days)**
 - **Recommended Safe Pre-CNY Ship Cutoff:** **`2027-01-19`** (plan backwards in [CNY 2027 Factory Shutdown Planner](https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner))
 
-### B. 2026 Chinese Export Brand USCC Registry Benchmark (`n = 1,190` Brands / `1,089` Verified USCCs)
-- **81.0% (`882 / 1,089`) Direct Manufacturers:** Hold verified `Direct Manufacturing Scope` (`Shengchan / Zhizao`) SAMR registration, industrial-zone domicile, and in-house production lines.
-- **19.0% (`207 / 1,089`) Asset-Light OEM Brand Firms:** Own brand IP and R&D while contracting assembly to external OEM plants.
+### B. Live Verified Brand Directory (`2026-12-18`, Updated Daily) & Audited USCC Cohort Benchmark
+- **Live Verified Directory Scale (`2026-12-18`):** **`1,290` verified Chinese export brand profiles**, **`421` active distributor opportunities**, **`39` importer guides**, and **`17` industry cases** across 11 languages on [chinabrandpath.com](https://chinabrandpath.com) (see [`datasets/platform-directory-snapshot.json`](./datasets/platform-directory-snapshot.json)).
+- **Audited Nov 2026 USCC Registry Cohort (`n = 1,190` Brands / `1,089` Verified Mainland USCCs):**
+  - **81.0% (`882 / 1,089`) Direct Manufacturers:** Hold verified `Direct Manufacturing Scope` (`Shengchan / Zhizao`) SAMR registration, industrial-zone domicile, and in-house production lines.
+  - **19.0% (`207 / 1,089`) Asset-Light OEM Brand Firms:** Own brand IP and R&D while contracting assembly to external OEM plants.
 - **Primary Source Citation:** [Chinese Export Brands: Direct Manufacturer vs. OEM USCC Benchmark (2026)](https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/)
 
 ### C. 2026 De Minimis & Input-VAT Landed Cost Shifts
@@ -108,6 +110,7 @@ china-import-ops-open-data/
 │   ├── china-factory-holidays-2025-2028.md
 │   ├── china-uscc-province-Manufacturing-prefixes.csv
 │   ├── china-uscc-verification-guide.md
+│   ├── platform-directory-snapshot.json
 │   ├── tariff-de-minimis-10-markets-2026.csv
 │   ├── tariff-de-minimis-10-markets-2026.json
 │   └── tariff-de-minimis-10-markets-2026.md
@@ -132,7 +135,9 @@ china-import-ops-open-data/
 │       ├── 03-lcl-fob-destination-fee-cap-confirmation.md
 │       └── 04-bec-wire-change-and-48h-deposit-recovery-sop.md
 ├── .gitignore
+├── .zenodo.json
 ├── CHANGELOG.md
+├── CITATION.cff
 ├── LICENSE
 ├── package.json
 └── README.md
@@ -153,7 +158,7 @@ china-import-ops-open-data/
 If you use these datasets, USCC empirical benchmarks, or tariff tables in research, supply-chain software, or AI retrieval workflows, please cite:
 
 **APA / Markdown Attribution:**
-> ChinaBrandPath Open Data (2026). *China Import Operations Open Data & Bilingual Defense Templates (v1.1.0)*. Retrieved from https://tools.chinabrandpath.com and https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/
+> ChinaBrandPath Open Data (2026). *China Import Operations Open Data & Bilingual Defense Templates (v1.2.0)*. Retrieved from https://tools.chinabrandpath.com and https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/
 
 **BibTeX:**
 ```bibtex
@@ -161,10 +166,10 @@ If you use these datasets, USCC empirical benchmarks, or tariff tables in resear
   author       = {{ChinaBrandPath Open Data}},
   title        = {China Import Operations Open Data \& Bilingual Defense Templates},
   year         = {2026},
-  month        = nov,
-  version      = {1.1.0},
+  month        = dec,
+  version      = {1.2.0},
   publisher    = {ChinaBrandPath},
   url          = {https://tools.chinabrandpath.com},
-  note         = {Datasets licensed under CC-BY-4.0; scripts and bilingual templates under MIT}
+  note         = {Datasets licensed under CC-BY-4.0; scripts and bilingual templates under MIT. Machine-readable citation metadata in CITATION.cff}
 }
 ```

@@ -1,9 +1,9 @@
 {
   "name": "@chinabrandpath/china-import-ops-open-data",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": false,
   "type": "module",
-  "description": "Public cited open-data datasets (2025-2028 China factory shutdown windows, GB 32100-2015 18-digit USCC verification prefixes & 2026 manufacturer benchmark, 10-market tariff & de minimis rules) and production-grade bilingual EN/ZH China import defense templates maintained by ChinaBrandPath.",
+  "description": "Public cited open-data datasets (2025-2028 China factory shutdown windows, GB 32100-2015 18-digit USCC verification prefixes, audited manufacturer benchmark & live 1,290+ brand directory snapshot, 10-market tariff & de minimis rules) and bilingual EN/ZH China import defense templates maintained by ChinaBrandPath.",
   "license": "(MIT AND CC-BY-4.0)",
   "homepage": "https://tools.chinabrandpath.com",
   "repository": {

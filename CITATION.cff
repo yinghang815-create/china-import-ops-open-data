@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: "China Import Operations Open Data & Bilingual Defense Templates"
+message: "If you use these datasets, USCC verification references, holiday shutdown windows, or bilingual trade defense templates in research, journalism, or software, please cite this dataset."
+type: dataset
+authors:
+  - name: "ChinaBrandPath Open Data"
+    website: "https://chinabrandpath.com"
+    email: "partner@chinabrandpath.com"
+  - family-names: "Wu"
+    given-names: "Yinghang"
+    affiliation: "ChinaBrandPath"
+repository-code: "https://github.com/yinghang815-create/china-import-ops-open-data"
+url: "https://tools.chinabrandpath.com"
+abstract: >-
+  Public, cited, machine-readable datasets (JSON, CSV, Markdown) and MIT-licensed
+  bilingual English-Chinese (EN/ZH) operational defense templates for overseas
+  importers, regional B2B distributors, customs analysts, and supply-chain
+  developers sourcing from mainland China. Covers 2025-2028 China export factory
+  holiday shutdown and port cutoff calendars (including CNY 2027), GB 32100-2015
+  18-digit USCC verification prefixes across 54 manufacturing hubs, the 2026
+  empirical USCC manufacturer-vs-OEM benchmark cohort alongside rolling live
+  ChinaBrandPath directory scale (1,290+ verified Chinese export brands as of
+  2026-12-18), and 10-market tariff, input-VAT recoverability, and de minimis
+  rules.
+keywords:
+  - china-import
+  - supply-chain-open-data
+  - uscc
+  - gb-32100-2015
+  - chinese-new-year-2027
+  - customs-tariff
+  - de-minimis
+  - landed-cost
+  - incoterms
+  - international-trade
+license: CC-BY-4.0
+version: "1.2.0"
+date-released: "2026-12-18"
+references:
+  - type: article
+    title: "Direct Manufacturer vs. Asset-Light OEM Brand in China: Findings from 1,190 Verified Export Brands (2026 Benchmark)"
+    authors:
+      - name: "ChinaBrandPath"
+    year: 2026
+    url: "https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/"
+  - type: software
+    title: "ChinaBrandPath Free Browser-Local Importer Workbench"
+    authors:
+      - name: "ChinaBrandPath"
+    year: 2026
+    url: "https://tools.chinabrandpath.com"

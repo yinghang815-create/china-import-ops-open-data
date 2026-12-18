@@ -1,0 +1,48 @@
+{
+  "title": "China Import Operations Open Data & Bilingual Defense Templates (2025-2028 Factory Shutdowns, GB 32100-2015 USCC Prefixes, 10-Market Tariff & De Minimis Matrix)",
+  "upload_type": "dataset",
+  "description": "Public, machine-readable open datasets (JSON, CSV, Markdown) and MIT-licensed bilingual English-Chinese (EN/ZH) operational defense templates maintained by ChinaBrandPath for overseas importers, regional B2B distributors, customs analysts, and supply-chain engineers importing from mainland China. Includes: (1) 2025-2028 China factory holiday shutdown and port cutoff calendars including CNY 2027 (recommended pre-CNY safe ship cutoff 2027-01-19); (2) GB 32100-2015 18-digit USCC MOD 31 verification guide, 54 export manufacturing hub prefixes, and empirical manufacturer-vs-OEM registry findings (audited Nov 2026 cohort n=1,190 / 1,089 verified USCCs; live ChinaBrandPath directory at 1,290 verified export brands and 421 distributor opportunities as of 2026-12-18, updated daily); (3) 10-market customs valuation, VAT recoverability, and de minimis rules (US, MX, DE, GB, SA, IN, BR, JP, ID, RU); and (4) four bilingual EN/ZH contract defense templates. Interactive browser-local calculators: https://tools.chinabrandpath.com. Live verified brand directory: https://chinabrandpath.com.",
+  "creators": [
+    {
+      "name": "ChinaBrandPath Open Data",
+      "affiliation": "ChinaBrandPath"
+    },
+    {
+      "name": "Wu, Yinghang",
+      "affiliation": "ChinaBrandPath"
+    }
+  ],
+  "keywords": [
+    "China import open data",
+    "Chinese New Year 2027 factory shutdown",
+    "GB 32100-2015 USCC",
+    "Supply chain risk",
+    "Customs tariff and de minimis",
+    "US Section 321",
+    "Mexico 16% IVA Pedimento",
+    "Landed cost calculation",
+    "International trade",
+    "B2B distribution"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://tools.chinabrandpath.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://chinabrandpath.com/distributor-opportunities/",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}

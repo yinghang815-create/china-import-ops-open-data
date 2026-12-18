@@ -1,6 +1,6 @@
 # China 18-Digit USCC Verification Guide & 2026 Manufacturer Benchmark (GB 32100-2015)
 
-> **Dataset & Guide:** `china-uscc-verification-guide` · **Last Updated:** `2026-11-29` · **License:** CC-BY-4.0  
+> **Dataset & Guide:** `china-uscc-verification-guide` · **Last Updated:** `2026-12-18` · **License:** CC-BY-4.0  
 > **Companion CSV (54 Export Hubs):** [china-uscc-province-Manufacturing-prefixes.csv](./china-uscc-province-Manufacturing-prefixes.csv)  
 > **Interactive Browser-Local Verifier:** [China Supplier 18-Digit USCC & Beneficiary Verifier](https://tools.chinabrandpath.com/china-supplier-verifier)  
 > **Cited Empirical Study:** [2026 Chinese Export Brands Direct Manufacturer vs. OEM USCC Benchmark](https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/)
@@ -82,7 +82,7 @@ export function verifyChinaUscc(rawCode) {
 
 ## 3. 2026 Empirical Benchmark: Direct Manufacturers vs. Asset-Light OEM Brand Firms
 
-In our 2026 empirical registry audit of **1,190 Chinese export brands** (**1,089 verified mainland USCC entities**), cross-referencing SAMR business scope (*Jingying Fanwei*), registered industrial zoning, environmental/production filings, and social-insured headcount (*Shebao Canbao Renshu*):
+In our November 2026 empirical registry audit cohort of **1,190 Chinese export brands** (**1,089 verified mainland USCC entities**; the live rolling ChinaBrandPath directory has since grown to **1,290 published export brands** and **421 active distributor opportunities** as of `2026-12-18`, updated daily, see [`platform-directory-snapshot.json`](./platform-directory-snapshot.json)), cross-referencing SAMR business scope (*Jingying Fanwei*), registered industrial zoning, environmental/production filings, and social-insured headcount (*Shebao Canbao Renshu*):
 
 | Verified Entity Classification | Count (n = 1,089 Verified USCCs) | Share | Operational Meaning for Overseas Distributors |
 | :--- | :---: | :---: | :--- |

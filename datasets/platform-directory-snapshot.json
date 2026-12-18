@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "platform-directory-snapshot",
+  "license": "CC-BY-4.0",
+  "snapshotDate": "2026-12-18",
+  "updateCadence": "Daily rolling additions on chinabrandpath.com; open-data snapshots refreshed periodically.",
+  "verificationSource": "https://chinabrandpath.com/sitemap_index.xml",
+  "liveDirectoryCounts": {
+    "verifiedExportBrands": 1290,
+    "activeDistributorOpportunities": 421,
+    "importerGuides": 39,
+    "industryCases": 17,
+    "supportedLanguages": 11,
+    "locales": ["en", "es", "fr", "pt", "de", "ja", "ar", "id", "hi", "ru", "zh-cn"]
+  },
+  "auditedUsccCohortBenchmark": {
+    "cohortDate": "2026-11",
+    "auditedBrands": 1190,
+    "verifiedMainlandUsccs": 1089,
+    "directManufacturersCount": 882,
+    "directManufacturersPct": 81.0,
+    "assetLightOemBrandsCount": 207,
+    "assetLightOemBrandsPct": 19.0,
+    "methodologyNote": "The 81.0% vs 19.0% ratio strictly reflects the audited November 2026 cohort (n=1,190 brands / 1,089 verified mainland USCCs). Subsequent daily brand additions (reaching 1,290 published brands by 2026-12-18) are tracked in liveDirectoryCounts and queued for the next full SAMR cohort re-audit.",
+    "primaryStudyUrl": "https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/"
+  },
+  "companionLinks": {
+    "workbenchHome": "https://tools.chinabrandpath.com",
+    "cny2027Planner": "https://tools.chinabrandpath.com/scenarios/china-cny-2027-factory-shutdown-planner",
+    "usccVerifier": "https://tools.chinabrandpath.com/china-supplier-verifier",
+    "landedCostCalculator": "https://tools.chinabrandpath.com/landed-cost-calculator",
+    "distributorOpportunities": "https://chinabrandpath.com/distributor-opportunities/",
+    "forDistributors": "https://chinabrandpath.com/for-distributors/"
+  }
+}
